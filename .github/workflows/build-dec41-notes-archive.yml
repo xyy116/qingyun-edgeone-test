@@ -26,8 +26,9 @@ jobs:
             git poppler-utils latexmk \
             texlive-latex-base texlive-latex-recommended texlive-latex-extra \
             texlive-fonts-recommended texlive-pictures texlive-science \
-            texlive-lang-english
+            texlive-lang-english texlive-plain-generic
           sudo apt-get clean
+          kpsewhich mathdots.sty
           df -h
 
       - name: Install Python dependencies
